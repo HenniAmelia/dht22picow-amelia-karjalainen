@@ -6,7 +6,7 @@ from paho.mqtt import client
 
 #Subscribe to MQTT
 BROKER = "iot.research.hamk.fi"
-TOPIC = "HAMK/Fo/DHT22/123456/#"
+TOPIC = "HAMK/Fo/DHT22/2607543/#"
  
 def on_connect(client, userdata, flags, reason_code, properties):
     print("Connected to broker")

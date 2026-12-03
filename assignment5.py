@@ -63,12 +63,12 @@ while True:
         temperature = sensor.temperature()
         humidity = sensor.humidity()
 
-        mqtt.publish(
+        client.publish(
             b"HAMK/Fo/DHT22/2607543/temperature",
             str(temperature)
         )
 
-        mqtt.publish(
+        client.publish(
             b"HAMK/Fo/DHT22/2607543/humidity",
             str(humidity)
         )
